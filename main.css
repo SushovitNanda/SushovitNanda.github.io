@@ -1,23 +1,23 @@
 /* ==========================================================================
    Sushovit Nanda — Portfolio
-   Design tokens: deep graphite-navy base, amber "signal" accent, cyan counter-accent.
+   Design tokens: light sky-blue base, darker blue borders, deep navy text, teal-blue accent, cobalt counter-accent.
    Type: Space Grotesk (display) / IBM Plex Sans (body) / IBM Plex Mono (data & labels)
    ========================================================================== */
 
 :root {
   /* Color */
-  --ink: #0C1119;
-  --surface: #131B27;
-  --surface-2: #1B2532;
-  --line: #263242;
-  --line-soft: #1E2836;
-  --text: #E8ECF2;
-  --text-muted: #8D9AAD;
-  --text-faint: #5C6A7E;
-  --accent: #E8A33D;
-  --accent-soft: #E8A33D26;
-  --accent-2: #4FC3D9;
-  --accent-2-soft: #4FC3D91F;
+  --ink: #D4E5F6;
+  --surface: #E6F0FA;
+  --surface-2: #C6DBF0;
+  --line: #6E95BE;
+  --line-soft: #9DBBDA;
+  --text: #0A1B2E;
+  --text-muted: #1E3550;
+  --text-faint: #2F4C6B;
+  --accent: #08546C;
+  --accent-soft: #08546C24;
+  --accent-2: #1A4C8F;
+  --accent-2-soft: #1A4C8F40;
 
   /* Type */
   --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
@@ -102,14 +102,14 @@ img { max-width: 100%; display: block; }
   position: sticky;
   top: 0;
   z-index: 200;
-  background: rgba(12, 17, 25, 0.82);
+  background: rgba(212, 229, 246, 0.88);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid transparent;
   transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 .site-header.is-scrolled {
   border-bottom-color: var(--line);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+  box-shadow: 0 6px 20px rgba(10, 27, 46, 0.12);
 }
 
 .nav-wrap {
@@ -273,7 +273,7 @@ img { max-width: 100%; display: block; }
   align-items: center;
 }
 .btn-primary { background: var(--accent); color: var(--ink); font-weight: 600; }
-.btn-primary:hover { transform: translateY(-2px); background: #f0af52; }
+.btn-primary:hover { transform: translateY(-2px); background: #064357; }
 .btn-ghost { border: 1px solid var(--line); color: var(--text); }
 .btn-ghost:hover { border-color: var(--accent); transform: translateY(-2px); }
 
@@ -293,7 +293,7 @@ img { max-width: 100%; display: block; }
   border: 1px solid var(--line);
   border-radius: var(--radius-l);
   padding: 12px;
-  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 20px 40px -18px rgba(10, 27, 46, 0.28);
   transition: border-color 0.3s ease, transform 0.3s ease;
 }
 .hero-figure:hover {
