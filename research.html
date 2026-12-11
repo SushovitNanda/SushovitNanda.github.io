@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Research &amp; Publications | Sushovit Nanda</title>
   <meta name="description"
-    content="Publications, research reports, patents, and research interests of Sushovit Nanda: LLM evaluation, AI control, multi-agent oversight, and AI security.">
+    content="Publications, research reports, patents, and research interests of Sushovit Nanda: LLM evaluation, behaviour drift, AI control, multi-agent oversight, and AI security.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -74,6 +74,24 @@
               requirements via sentence embeddings, eliminating the need for labeled training data.</p>
             <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5588660" target="_blank"
               rel="noopener">Read on SSRN ↗</a>
+          </article>
+
+          <article class="pub-card">
+            <p class="pub-kind">Research report · AI Alignment Foundation AI Alignment Hackathon in Brazil · Dec 2026</p>
+            <h3>Catching Silent Behaviour Drift in Local Model Updates</h3>
+            <p class="pub-meta">Sushovit Nanda · Sole author · Track 2: Evals for RSI</p>
+            <p class="pub-desc">A sequential test that certifies whether a local model's behaviour changed, did not
+              change, or cannot yet be told after an update, with error control over a whole history of updates.
+              Ten small fine-tunes on harmless everyday data each passed a check against the version before, while
+              refusals drifted by 0.11 to 0.39 in total across Llama 3.2 3B, Gemma 3 4B, and Qwen3 4B. Checking
+              every update against the original as well caught all six chains, with 4 wrong verdicts in 154,800
+              replayed tests.</p>
+            <div class="pub-links">
+              <a class="pub-link" href="https://github.com/SushovitNanda/Catching-Silent-Behaviour-Drift-in-Local-Model-Updates/blob/main/reports/sprint_report.pdf" target="_blank" rel="noopener">Report (PDF) ↗</a>
+              <a class="pub-link" href="https://github.com/SushovitNanda/Catching-Silent-Behaviour-Drift-in-Local-Model-Updates/blob/main/reports/conference_draft_icml.pdf" target="_blank" rel="noopener">Conference draft (PDF) ↗</a>
+              <a class="pub-link" href="https://github.com/SushovitNanda/Catching-Silent-Behaviour-Drift-in-Local-Model-Updates" target="_blank" rel="noopener">Code &amp; results ↗</a>
+              <a class="pub-link" href="https://aialignmentfoundation.org/hackathons/brazil-alignment-2026" target="_blank" rel="noopener">Hackathon page ↗</a>
+            </div>
           </article>
 
           <article class="pub-card">
