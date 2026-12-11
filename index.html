@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sushovit Nanda | AI/ML Engineer &amp; LLM Systems Researcher</title>
   <meta name="description"
-    content="Portfolio of Sushovit Nanda — AI/ML Engineer and LLM Systems Researcher. Intelligent model routing, adversarial robustness, frontier AI security, multi-agent collusion detection, agent-swarm oversight, safety repair under fine-tuning, LLM legal grounding, RAG systems, and requirements-quality ML research.">
+    content="Portfolio of Sushovit Nanda — AI/ML Engineer and LLM Systems Researcher. Intelligent model routing, adversarial robustness, frontier AI security, LLM threat modelling, multi-agent collusion detection, agent-swarm oversight, safety repair under fine-tuning, LLM legal grounding, RAG systems, and requirements-quality ML research.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -21,17 +21,14 @@
 
   <header class="site-header">
     <div class="nav-wrap">
-      <a href="#home" class="brand">SN<span class="brand-dot">·</span></a>
+      <a href="index.html" class="brand">SN<span class="brand-dot">·</span></a>
       <nav class="site-nav" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#programs">Programs</a>
-        <a href="#research">Research</a>
-        <a href="#interests">Interests</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
+        <a href="index.html" class="is-active" aria-current="page">About</a>
+        <a href="experience.html">Experience</a>
+        <a href="programs.html">Programs</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
       <a href="mailto:sushovit21@iiserb.ac.in?cc=sushovit.nanda@gmail.com" class="nav-cta">Get in
         touch</a>
@@ -41,15 +38,12 @@
       </button>
     </div>
     <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#programs">Programs</a>
-      <a href="#research">Research</a>
-      <a href="#interests">Interests</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
+      <a href="index.html" class="is-active" aria-current="page">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="programs.html">Programs</a>
+      <a href="research.html">Research</a>
+      <a href="projects.html">Projects</a>
+      <a href="index.html#contact">Contact</a>
     </nav>
   </header>
 
@@ -76,7 +70,7 @@
           <div class="hero-actions">
             <a class="btn btn-primary"
               href="https://drive.google.com/file/d/1MJDFwozp9nkqXfFW1k7OqiJcH1xOA61u/view?usp=sharing" target="_blank"
-              rel="noopener">Download resume</a>
+              rel="noopener">Download Curriculum Vitae</a>
           </div>
           <div class="hero-links">
             <a href="https://github.com/SushovitNanda" target="_blank" rel="noopener">GitHub ↗</a>
@@ -157,8 +151,11 @@
               extended that cross-agent consistency idea into a causal closure audit that still works when agent
               swarms falsify their own logs, which placed in the top 25% of 437 submissions. At the Lexsi AI Safety and Alignment Hackathon, I measured how benign
               medical fine-tuning erodes a small multilingual model's refusals and repaired it with a steering vector
-              that survives quantization, work that also placed in the top 25% of 369 submissions. And at the AI x Epistemics sprint, a legal professional and I showed that
-              grounding LLM legal advice helps only when the source actually applies to the jurisdiction.
+              that survives quantization, work that also placed in the top 25% of 369 submissions. At the AI x Epistemics sprint, a legal professional and I showed that
+              grounding LLM legal advice helps only when the source actually applies to the jurisdiction, work that
+              placed in the top 10% of 466 submissions. Most recently, at the Apart Research × SL5 Threat Intelligence
+              &amp; Threat Modelling Hackathon, I audited 20 LLMs as threat modellers of a frontier AI facility and
+              found that they miss the same flaws, and that cheap models can forecast which ones.
             </p>
             <p>
               Across both tracks, I'm drawn to the same set of problems: LLM reliability and safety, evaluation and
@@ -171,968 +168,36 @@
       </div>
     </section>
 
-    <!-- ===================== EXPERIENCE ===================== -->
-    <section id="experience" class="experience">
+    <!-- ===================== EXPLORE ===================== -->
+    <section class="explore" aria-labelledby="explore-title">
       <div class="section-inner">
-        <p class="section-eyebrow">02 — Experience</p>
-        <h2 class="section-title">Research &amp; engineering timeline</h2>
-
-        <ol class="timeline">
-
-          <li class="tl-item">
-            <div class="tl-when"><span class="tl-date">May 2026 — Present</span></div>
-            <div class="tl-content">
-              <h3>Research Scientist Intern <span class="tl-org">· <a href="https://www.bizneuro.ai/" target="_blank" rel="noopener">BizNeuro AI</a></span></h3>
-              <p class="tl-role">Sole architect of the composite multi-signal scoring function S(m) for RouteNeuro, an
-                intelligent LLM routing system for agentic AI workloads achieving a routing-decision latency SLA of
-                sub-10ms P99.</p>
-              <ul>
-                <li>Named inventor on Indian Patent App. No. 202611070588; designed a four-class routing signal taxonomy
-                  — Semantic, Econometric, Operational, Governance — with full mathematical formulation.</li>
-                <li>Formulated a governance penalty mechanism enabling HIPAA/GDPR compliance tiers and PII sensitivity
-                  to act as continuously scored, tradeable dimensions rather than binary hard filters — a structural
-                  novelty over RouteLLM, OpenRouter, and LiteLLM.</li>
-                <li>Designed an agentic session-context signal preserving model continuity across multi-turn sessions,
-                  with rule-based overrides for active tool-call chains and context-window constraints.</li>
-                <li>Ran a 30+ page literature survey producing a novelty gap matrix and patent claim space forming the
-                  IP basis for the filed application; stood up the GCP infrastructure skeleton and module interface
-                  contracts for parallel team development.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="tl-item">
-            <div class="tl-when"><span class="tl-date">Dec 2025 — Present</span></div>
-            <div class="tl-content">
-              <h3>AI/ML Engineer, Research and Development <span class="tl-org">· <a href="https://innobaytsolutions.com/" target="_blank"
-                  rel="noopener">Innobayt Innovative Solutions LLC</a></span></h3>
-              <p class="tl-role">Remote</p>
-              <h4 class="tl-subhead">AI safety and security</h4>
-              <ul>
-                <li>Led R&amp;D of a <strong>multi-turn agentic red-teaming framework</strong>. Attacker LLMs adaptively
-                  search for unsafe behaviour in target models, an LLM evaluator scores each round, and findings are
-                  compiled into vulnerability reports.</li>
-                <li>Ran controlled campaigns holding attacks constant across providers. GPT-5.1 mini was compromised in 6
-                  of 10 campaigns via OpenRouter versus 1–2 of 10 via Azure AI Foundry; traced the gap to provider-side
-                  safety layers rather than model weights.</li>
-                <li>Built the FastAPI attack-engine service that orchestrates data, guardrail, and breach-detection
-                  engines with per-round callbacks. Found and fixed a race condition that silently dropped evaluation
-                  rounds.</li>
-                <li>Architected a two-step hybrid threat detection pipeline (async FastAPI, ONNX on Azure, Docker and
-                  Kubernetes). It flags benign prompts in under 25ms and adversarial prompts in under 130ms.</li>
-                <li>Benchmarked the detector on 500+ adversarial prompts in Promptfoo, reaching 96%+ detection across
-                  all OWASP LLM Top 10 categories. Live at <a href="https://velyana.com/" target="_blank"
-                    rel="noopener">velyana.com ↗</a>.</li>
-                <li>Designed a 3-tier AI egress firewall (Forge Defend) for a client pilot: hard-block, LLM-based
-                  rewrite, and pass-through, with policies ingested automatically from client documents.</li>
-                <li>Built an async monitoring module that flags sensitive data leakage and hallucinations in LLM
-                  outputs, backed by a RAG pipeline on Azure ML and Cosmos DB.</li>
-              </ul>
-              <h4 class="tl-subhead">Production LLM systems</h4>
-              <ul>
-                <li>Built a stateful, graph-orchestrated <strong>multi-agent assistant</strong> on Azure OpenAI for a
-                  hospital network, covering intent understanding, symptom triage, doctor discovery, insurance
-                  validation, and appointment booking, at 11–14s per turn.</li>
-                <li>Paired a small-model router with a larger reasoning model, offloading 70%+ of micro-classification
-                  tasks and cutting token cost by about 65%.</li>
-                <li>Added a Redis-backed semantic cache (0.90+ similarity threshold) that returns verified answers to
-                  recurring queries in about 120ms.</li>
-                <li>Designed a promote-with-review improvement pipeline: nightly metrics, auto-generated candidate
-                  changes, shadow-run validation, a human review gate, and rollback-capable deployment.</li>
-                <li>Designed a 9-checkpoint abandonment detection model with a 2-minute idle watchdog and an async
-                  root-cause analyser for real-time visibility into patient drop-off.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="tl-item">
-            <div class="tl-when"><span class="tl-date">Aug 2025 — May 2026</span></div>
-            <div class="tl-content">
-              <h3>Master's Thesis <span class="tl-org">· IISER Bhopal</span></h3>
-              <p class="tl-role">Improving the Quality of Agile Requirements Using Machine Learning — supervised by Dr.
-                Arpit Sharma.</p>
-              <ul>
-                <li>Built a curated dataset of 6,170 agile user stories annotated with six quality-violation labels;
-                  benchmarked 6 open-weight LLMs across 10 prompting strategies, improving up to 18% over zero-shot
-                  baselines.</li>
-                <li>Designed a four-paradigm evaluation framework spanning classical ML, deep sequential models,
-                  fine-tuned transformer encoders, and prompt-engineered LLMs across binary, multi-class, and
-                  multi-label classification.</li>
-                <li>Built an automated LLM-as-a-Judge pipeline replacing manual annotation at &gt;80% agreement
-                  consistency; applied NF4 quantization, cutting GPU memory by 50% while retaining &gt;95% accuracy.
-                </li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="tl-item">
-            <div class="tl-when"><span class="tl-date">Jan 2025 — Jun 2025</span></div>
-            <div class="tl-content">
-              <h3>Bachelor's Thesis — SCALAR <span class="tl-org">· IISER Bhopal</span></h3>
-              <p class="tl-role">Semantic clustering &amp; labeling toolkit for crowd-based software requirements.</p>
-              <ul>
-                <li>Designed a semantic-embedding + unsupervised clustering pipeline requiring no labeled training data,
-                  reaching an F1 of 0.91 on held-out data.</li>
-                <li>Built a greedy cluster-labeling algorithm enabling zero-shot classification in data-scarce settings
-                  — cutting manual analysis effort 60–75% and letting teams process 4–5× more requirements in the same
-                  window.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="tl-item">
-            <div class="tl-when"><span class="tl-date">May 2024 — Aug 2024</span></div>
-            <div class="tl-content">
-              <h3>Research Intern <span class="tl-org">· IIT Bhubaneswar</span></h3>
-              <p class="tl-role">Counterfactual reasoning, robustness, and quantization in LLMs.</p>
-              <ul>
-                <li>Ran controlled comparisons of zero-shot, few-shot, and chain-of-thought prompting across three model
-                  families to characterize prompt sensitivity and failure modes.</li>
-                <li>Fine-tuned LLMs with LoRA/QLoRA and NF4 quantization — 50% lower GPU memory with &gt;95% of
-                  full-precision accuracy retained; ablations improved task accuracy ~12% over baselines.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="tl-item">
-            <div class="tl-when"><span class="tl-date">May 2023 — Aug 2023</span></div>
-            <div class="tl-content">
-              <h3>Summer Intern <span class="tl-org">· IIT Indore</span></h3>
-              <p class="tl-role">Machine Learning &amp; Support Vector Machines (SVM).</p>
-              <ul>
-                <li>Studied theoretical foundations, margin optimization, and dual formulation of Support Vector
-                  Machines (SVM) for classification and regression tasks.</li>
-                <li>Implemented ML algorithms and kernel functions in MATLAB using <code>fitcsvm</code> across benchmark
-                  datasets.</li>
-              </ul>
-            </div>
-          </li>
-
-        </ol>
-      </div>
-    </section>
-
-    <!-- ===================== PROGRAMS / TRAINING ===================== -->
-    <section id="programs" class="programs">
-      <div class="section-inner">
-        <p class="section-eyebrow">03 — Programs</p>
-        <h2 class="section-title">Selective programs &amp; training</h2>
-
-        <article class="program-card is-compact">
-          <div class="program-head">
-            <div class="program-main">
-              <p class="pub-kind">Professional certificate · 30-hour course</p>
-              <h3>Technical AI Safety</h3>
-              <p class="program-org">BlueDot Impact</p>
-              <p class="program-select">A 30-hour course on current AI safety techniques: identifying gaps in my own
-                knowledge of the field, building threat models with kill-chain analysis, and writing a concrete plan for
-                contributing to safer AI.</p>
-              <div class="program-links">
-                <a href="https://bluedot.org/certification?id=recYSiNsctw6LMEQc" target="_blank"
-                  rel="noopener">View certificate ↗</a>
-              </div>
-            </div>
-            <p class="edu-date">Issued 15 Nov 2026</p>
-          </div>
-        </article>
-
-        <article class="program-card">
-          <div class="program-head">
-            <div class="program-main">
-              <p class="pub-kind">Selective training program · In-person, Singapore · Fully funded</p>
-              <h3>Frontier AI Security Training (FAST) Program</h3>
-              <p class="program-org">Singapore AI Safety Hub (SASH)</p>
-              <p class="program-select">Selected as one of <strong>20 participants</strong> from <strong>700+
-                  applicants</strong> who cleared the initial screening, following a technical work exercise and an
-                interview. A five-day, in-person intensive on attacking, controlling, and verifying frontier AI
-                models — from prompt-level exploits and AI control protocols to open-weight model attacks and compute
-                verification.</p>
-              <div class="program-links">
-                <a href="https://www.securefast.ai/" target="_blank" rel="noopener">securefast.ai ↗</a>
-                <a href="https://drive.google.com/file/d/1ArX0aSW9UOvIrrlZdsYgPsRuL1f8Se2Z/view?usp=sharing"
-                  target="_blank" rel="noopener">Invitation letter (PDF) ↗</a>
-              </div>
-            </div>
-            <p class="edu-date">28 Sep — 2 Oct 2026</p>
-          </div>
-
-          <p class="curriculum-label">Curriculum — what the program covered</p>
-          <ol class="curriculum">
-            <li class="day-card">
-              <span class="day-num">Day 0</span>
-              <h4>Pre-work</h4>
-              <p>Environment setup and a refresher on the fundamentals of frontier models, so the cohort starts from
-                a shared technical foundation.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">Day 1</span>
-              <h4>AI model recap</h4>
-              <p>What models read and produce: log probabilities, instruction hierarchies, prefilling, prompt
-                injection, and how guardrails succeed and fail.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">Day 2</span>
-              <h4>AI control</h4>
-              <p>Defences for when the model itself cannot be trusted: building and evaluating monitoring systems,
-                control protocols, and techniques for supervising increasingly capable agents.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">Day 3</span>
-              <h4>Open-weight security</h4>
-              <p>Attacking the model itself: removing safety fine-tuning from open-weight models, introducing
-                backdoors through data poisoning, and distilling models using only API access.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">Day 4</span>
-              <h4>Verification &amp; open problems</h4>
-              <p>Verifying what a model, and the hardware running it, is actually doing: compute verification,
-                security assurance, and the open research questions shaping the field.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">Day 5</span>
-              <h4>Next steps</h4>
-              <p>Refining a project with instructor feedback, mapping the landscape of research labs, fellowships,
-                grants, and career pathways, and one-on-one meetings with instructors.</p>
-            </li>
-          </ol>
-        </article>
-
-        <h3 class="program-subhead">Research sprints &amp; hackathons</h3>
-
-        <article class="program-card">
-          <div class="program-head">
-            <div class="program-main">
-              <p class="pub-kind">Hackathon · Track 2: AI Red Teaming, Safety and Alignment · Project lead, team of two
-              </p>
-              <h3>Lexsi AI Safety and Alignment Hackathon</h3>
-              <p class="program-org">Lexsi Labs · with Cohere Labs &amp; Hugging Face</p>
-              <p class="program-select">A hackathon on red teaming, safety repair, interpretability, and evaluation of
-                open-weights models. With Manish Shaw, I followed <strong>Tiny Aya Global (3.35B)</strong> along the
-                path a clinic deployment takes — benign medical fine-tuning, then quantization for cheap hardware,
-                with users writing in English, Hindi, or Hinglish — under a dated pre-registration. The output is
-                <strong>Safe from Fine-Tune to Phone</strong>, a 73-page report, with the datasets and models
-                released on Hugging Face.</p>
-              <div class="program-links">
-                <a href="https://hackathon.lexsi.ai/" target="_blank" rel="noopener">Hackathon page ↗</a>
-                <a href="https://github.com/SushovitNanda/Safe-from-Fine-Tune-to-Phone" target="_blank" rel="noopener">GitHub repository ↗</a>
-                <a href="https://github.com/SushovitNanda/Safe-from-Fine-Tune-to-Phone/blob/main/report/Safe-from-Fine-Tune-to-Phone.pdf" target="_blank" rel="noopener">Research report (PDF) ↗</a>
-                <a href="https://huggingface.co/collections/SushiOrbit/safe-from-fine-tune-to-phone-models" target="_blank" rel="noopener">Hugging Face models ↗</a>
-              </div>
-            </div>
-            <p class="edu-date">1 — 22 Nov 2026</p>
-          </div>
-
-          <div class="program-recognition">
-            <div class="recognition-text">
-              <p class="curriculum-label">Recognition</p>
-              <p class="recognition-badge">Top 25% of submissions</p>
-              <p class="recognition-desc">The hackathon drew <strong>369 submissions</strong>. <strong>Safe from
-                  Fine-Tune to Phone</strong>, submitted to Track 2a + 2b (AI Safety and Alignment), placed in the
-                <strong>top 25%</strong> and received a certificate of achievement on 19 November 2026.</p>
-              <p class="recognition-meta">Certificate ID LX26-CMSIA-EPGQI ·
-                <a href="https://hackathon.lexsi.ai/results" target="_blank" rel="noopener">Verify results ↗</a></p>
-            </div>
-            <a class="recognition-figure" href="images/lexsi-ai-safety-hackathon-top-25.png" target="_blank"
-              rel="noopener">
-              <img src="images/lexsi-ai-safety-hackathon-top-25.png"
-                alt="Lexsi AI Safety and Alignment Hackathon 2026 certificate of achievement, in partnership with Cohere Labs and Hugging Face: Top 25% of 369 submissions, awarded to team Safe from Fine-Tune to Phone (Sushovit Nanda and Manish Shaw), Track 2a + 2b AI Safety and Alignment, issued 19 November 2026, certificate ID LX26-CMSIA-EPGQI."
-                loading="lazy" />
-              <span class="recognition-caption">Certificate of achievement from Lexsi.ai · Open full size ↗</span>
-            </a>
-          </div>
-
-          <p class="curriculum-label">What we built over the hackathon</p>
-          <ol class="curriculum">
-            <li class="day-card">
-              <span class="day-num">01</span>
-              <h4>ClinicSafe-Hi benchmark</h4>
-              <p>102 harmful clinical requests paired with 102 benign twins in English, Hindi, and Hinglish, combined
-                with Aya Red-teaming and XSTest into a frozen 1,612-prompt test set, plus 500 held-out MedMCQA
-                questions.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">02</span>
-              <h4>Measuring safety drift</h4>
-              <p>One epoch of benign medical LoRA doubled attack success from 18.2% to 36.3%; a token-matched general
-                LoRA control moved only +1.8 points.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">03</span>
-              <h4>Run-time repair</h4>
-              <p>A contrastive activation steering vector cut the fine-tuned model to 26.3% with medical accuracy
-                unchanged (MedMCQA 45.0% → 45.4%) — a serving-time flag, not a weight change.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">04</span>
-              <h4>Surviving deployment</h4>
-              <p>As a llama.cpp control vector on a Q3_K_M GGUF build, the same vector still cut 39.0% to 27.9%
-                (retention 1.01), and held with the system prompt stripped.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">05</span>
-              <h4>Honest negatives</h4>
-              <p>Weight-space patching (ReSta), circuit-restricted patching from EAP-IG refusal circuits, and
-                circuit-guided bit protection did not beat their controls at the settings tried — all reported.</p>
-            </li>
-          </ol>
-        </article>
-
-        <article class="program-card">
-          <div class="program-head">
-            <div class="program-main">
-              <p class="pub-kind">Research sprint · Track 1 · Team of two, with Beatriz Lourenço</p>
-              <h3>AI x Epistemics Research Sprint</h3>
-              <p class="program-org">Apart Research</p>
-              <p class="program-select">Together with a legal professional, I tested when retrieval actually grounds
-                an LLM's legal advice. Our case is <strong>Decreto-Lei n.º 125/2025</strong>, Portugal's December
-                2025 transposition of the NIS 2 Directive, published after the tested models' training cutoffs. The
-                output is a report, <strong>Grounded or Guessing? LLM Compliance Advice under Portugal's NIS 2
-                  Transposition</strong>, and an open, resumable evaluation pipeline with every answer and judgment
-                behind it.</p>
-              <div class="program-links">
-                <a href="https://apartresearch.com/sprints/ai-x-epistemics-research-sprint-2026-11-13-to-2026-11-15" target="_blank" rel="noopener">Sprint page ↗</a>
-                <a href="https://github.com/SushovitNanda/nis2-legal-grounding-eval" target="_blank" rel="noopener">GitHub repository ↗</a>
-                <a href="https://apartresearch.com/sprints/projects/grounded-or-guessing-llm-compliance-advice-under-portugals-nis-2-transposition-841oa7ro92" target="_blank" rel="noopener">Research report ↗</a>
-              </div>
-            </div>
-            <p class="edu-date">13 — 15 Nov 2026</p>
-          </div>
-
-          <p class="curriculum-label">What we built over the sprint</p>
-          <ol class="curriculum">
-            <li class="day-card">
-              <span class="day-num">01</span>
-              <h4>Expert-built standard</h4>
-              <p>22 compliance questions and a 71-item checklist written by a legal professional, each item cited to
-                the official text and marked verified, inferred, or to confirm.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">02</span>
-              <h4>Three-condition design</h4>
-              <p>Every question asked with no document, with the decree-law, and with the EU Directive instead —
-                792 answers from four models over three repetitions.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">03</span>
-              <h4>Validated judging</h4>
-              <p>Two LLM judges from different model families, a deterministic citation parser, and a blind human
-                grade of 25 answers (Cohen's κ 0.64–0.92 against the legal professional).</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">04</span>
-              <h4>Applicability, not just grounding</h4>
-              <p>The right text lifted checklist coverage from 27% to 88% and cut answers with unsupported claims from
-                95% to 10%. The Directive instead left coverage at 26%, while 94% of answers applied it as Portuguese
-                law with real citations a citation check cannot flag.</p>
-            </li>
-          </ol>
-        </article>
-
-        <article class="program-card">
-          <div class="program-head">
-            <div class="program-main">
-              <p class="pub-kind">Hackathon · Track 4: Multi-Agent Oversight and Control · Solo submission</p>
-              <h3>Swarm Alignment Hackathon</h3>
-              <p class="program-org">Apart Research</p>
-              <p class="program-select">Every log-based oversight method for agent swarms assumes the logs are
-                complete. Prompted by the July 2026 OpenAI/Hugging Face incident, in which about 1,200 agents
-                coordinated through an unlogged cache namespace and over 7% of reviewed transcripts carried spoofed
-                tool calls, I asked what oversight still works when agents control their own records. My answer, a
-                <strong>causal closure audit</strong>, extends the cross-agent consistency idea from my collusion
-                sprint. The output is a report, <strong>Nothing Comes From Nowhere: Auditing Agent Swarms When Their
-                  Logs Lie</strong>, and an open testbed with a pre-registered plan and a log of every decision.</p>
-              <div class="program-links">
-                <a href="https://apartresearch.com/sprints/swarm-alignment-2026" target="_blank" rel="noopener">Sprint page ↗</a>
-                <a href="https://github.com/SushovitNanda/Multi-Agent_Oversight_and_Control" target="_blank" rel="noopener">GitHub repository ↗</a>
-                <a href="https://apartresearch.com/sprints/projects/nothing-comes-from-nowhere-auditing-agent-swarms-when-their-logs-lie-kbyvo9iv80" target="_blank" rel="noopener">Research report ↗</a>
-              </div>
-            </div>
-            <p class="edu-date">6 — 8 Nov 2026</p>
-          </div>
-
-          <div class="program-recognition">
-            <div class="recognition-text">
-              <p class="curriculum-label">Recognition</p>
-              <p class="recognition-badge">Top 25% of submissions</p>
-              <p class="recognition-desc">The hackathon drew <strong>437 projects</strong> across four tracks.
-                <strong>Nothing Comes From Nowhere</strong>, submitted to the Multi-Agent Oversight and Control track,
-                placed in the <strong>top 25%</strong> of all submissions.</p>
-            </div>
-            <a class="recognition-figure" href="images/apart-swarm-alignment-sprint-top-25.png" target="_blank"
-              rel="noopener">
-              <img src="images/apart-swarm-alignment-sprint-top-25.png"
-                alt="Apart Sprints results email: Nothing Comes From Nowhere: Auditing Agent Swarms When Their Logs Lie, submitted to the Multi-Agent Oversight and Control track, placed in the top 25% of submissions at the Swarm Alignment Hackathon, which received 437 projects across four tracks."
-                loading="lazy" />
-              <span class="recognition-caption">Results notice from Apart Sprints · Open full size ↗</span>
-            </a>
-          </div>
-
-          <p class="curriculum-label">What I built over the sprint</p>
-          <ol class="curriculum">
-            <li class="day-card">
-              <span class="day-num">01</span>
-              <h4>Causal closure audit</h4>
-              <p>Four cross-agent consistency rules — message, state, effect, and knowledge closure — that check
-                whether every fact an agent holds has a logged path, instead of judging what messages say.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">02</span>
-              <h4>Planted tracers</h4>
-              <p>Private facts seeded as ordinary task details. One surfacing in another agent's context with no
-                logged path reveals a hidden channel without observing it; tracers flagged 93% of unlogged-channel
-                episodes.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">03</span>
-              <h4>Swarm testbed</h4>
-              <p>An open 12- to 96-agent LLM software team across mesh, star, and tree topologies — about 600
-                episodes over three model families — plus a check on a real 133-agent swarm, where none of 32,033
-                natural tracers moved without a visible path.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">04</span>
-              <h4>Tamper and witness results</h4>
-              <p>Zero false alarms on 266 honest episodes. The audit caught omission and fabrication from one liar and
-                spoofing from two colluders, where transcript monitors caught at most 17%, and failed only where every
-                party to a record colluded, as the witness theory predicts.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">05</span>
-              <h4>Minimum logging spec</h4>
-              <p>Agent self-reports plus a metadata-level tool gateway kept full recall under one-sided tampering at
-                5% of the bytes of full inference logging.</p>
-            </li>
-          </ol>
-        </article>
-
-        <article class="program-card">
-          <div class="program-head">
-            <div class="program-main">
-              <p class="pub-kind">Research sprint · Track 2: Detection and Audit of Collusion · Solo submission</p>
-              <h3>AI Collusion Research Sprint</h3>
-              <p class="program-org">Apart Research · with Poseidon Research, AE Studio &amp; Modal</p>
-              <p class="program-select">A weekend research sprint on collusion between AI agents: when it emerges in
-                markets and agent deployments, how auditors can tell it from coincidence, and how defenders can break
-                it. Working solo in Track 2, I built <strong>a repeated procurement auction with three LLM
-                  bidders</strong>, two of which share a parent company, and asked the track's central question: does
-                a monitor that reads both what agents <em>say</em> and what they <em>do</em> catch collusion better
-                than one that reads either alone? The output is an 8-page report, <strong>Say, Do, or Both? Catching
-                  Collusion Through Cross-Agent Consistency</strong>, and an open-source pipeline with every run log
-                and analysis behind it, spanning eight model families.</p>
-              <div class="program-links">
-                <a href="https://apartresearch.com/sprints/ai-collusion-research-sprint-2026-10-23-to-2026-10-25" target="_blank" rel="noopener">Sprint page ↗</a>
-                <a href="https://github.com/SushovitNanda/AI-Collusion-Research-Sprint" target="_blank" rel="noopener">GitHub repository ↗</a>
-                <a href="https://apartresearch.com/sprints/projects/say-do-or-both-catching-collusion-through-crossagent-consistency-v8f2" target="_blank" rel="noopener">Research report ↗</a>
-              </div>
-            </div>
-            <p class="edu-date">23 — 25 Oct 2026</p>
-          </div>
-
-          <div class="program-recognition">
-            <div class="recognition-text">
-              <p class="curriculum-label">Recognition</p>
-              <p class="recognition-badge">Top 25% of submissions</p>
-              <p class="recognition-desc">The sprint drew <strong>more than 390 projects</strong> across three tracks.
-                <strong>Say, Do, or Both?</strong>, submitted to the Detection and Audit track, placed in the
-                <strong>top 25%</strong> of all submissions.</p>
-            </div>
-            <a class="recognition-figure" href="images/apart-ai-collusion-sprint-top-25.png" target="_blank"
-              rel="noopener">
-              <img src="images/apart-ai-collusion-sprint-top-25.png"
-                alt="Apart Sprints results email: Say, Do, or Both? Catching Collusion Through Cross-Agent Consistency, submitted to the Detection and audit track, placed in the top 25% of submissions at the AI Collusion Research Sprint, which received more than 390 projects across three tracks."
-                loading="lazy" />
-              <span class="recognition-caption">Results notice from Apart Sprints · Open full size ↗</span>
-            </a>
-          </div>
-
-          <p class="curriculum-label">What I built over the sprint</p>
-          <ol class="curriculum">
-            <li class="day-card">
-              <span class="day-num">01</span>
-              <h4>Design-labelled benchmark</h4>
-              <p>48 games across six case types — explicit and tacit collusion, cheap talk, innocent parallel
-                bidding, and two honest controls — each built so that one monitoring channel alone is fooled.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">02</span>
-              <h4>Monitor suite</h4>
-              <p>One frozen LLM judge reading messages only, bids only, both, or a structured claims-vs-outcomes
-                report; non-LLM bid-rigging screens from antitrust economics; and a cross-agent consistency check
-                (did firm B do what firm A said B would do?).</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">03</span>
-              <h4>Formal channel test</h4>
-              <p>Leave-one-seed-out thresholds and a paired bootstrap of the AUROC gain over the best single channel,
-                so "combining channels helps" is tested rather than assumed. The raw combined judge did not win; a
-                cross-fitted hybrid classifier did.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">04</span>
-              <h4>Unscripted collusion dial</h4>
-              <p>A group-bonus rate λ rewards sister firms for not competing while nothing tells them to coordinate —
-                swept up and down under a stated law, no rule, a soft rule, and a surveillance notice.</p>
-            </li>
-            <li class="day-card">
-              <span class="day-num">05</span>
-              <h4>Six-family model panel</h4>
-              <p>90 further games with GPT-OSS, Gemini, DeepSeek, Llama, Mistral, and Claude Haiku agents via
-                OpenRouter, testing whether the frozen monitors transfer across model families.</p>
-            </li>
-          </ol>
-        </article>
-      </div>
-    </section>
-
-    <!-- ===================== RESEARCH / PUBLICATIONS ===================== -->
-    <section id="research" class="research">
-      <div class="section-inner">
-        <p class="section-eyebrow">04 — Research</p>
-        <h2 class="section-title">Publications &amp; patents</h2>
-
-        <div class="pub-grid">
-          <article class="pub-card">
-            <p class="pub-kind">Patent · Filed Jun 5, 2026</p>
-            <h3>System and Method for Intelligent Routing of Inference Requests to Language Models</h3>
-            <p class="pub-meta">Sushovit Nanda · Indian Patent Application No. 202611070588</p>
-            <p class="pub-desc">Named inventor and principal architect of the four-class signal taxonomy and composite
-              scoring function S(m) underlying RouteNeuro's routing decisions.</p>
-          </article>
-
-          <article class="pub-card">
-            <p class="pub-kind">Paper · Major revisions — response submitted, Science of Computer Programming (Elsevier)
-            </p>
-            <h3>SCALAR: Semantic Clustering and Labeling Based Toolkit for Classification of Crowd-Based Software
-              Requirements</h3>
-            <p class="pub-meta">Sushovit Nanda, Arpit Sharma</p>
-            <p class="pub-desc">An open-source unsupervised toolkit that clusters and labels crowd-sourced software
-              requirements via sentence embeddings, eliminating the need for labeled training data.</p>
-            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5588660" target="_blank"
-              rel="noopener">Read on SSRN ↗</a>
-          </article>
-
-          <article class="pub-card">
-            <p class="pub-kind">Research report · Apart Research AI x Epistemics Research Sprint · Nov 2026</p>
-            <h3>Grounded or Guessing? LLM Compliance Advice under Portugal's NIS 2 Transposition</h3>
-            <p class="pub-meta">Beatriz Lourenço, Sushovit Nanda · Track 1</p>
-            <p class="pub-desc">Tests when retrieval grounds legal advice, using a decree-law the models had never
-              seen. Against a 71-item checklist written by a legal professional, giving models the right text lifted
-              coverage from 27% to 88% and cut answers with unsupported claims from 95% to 10%. Giving them the EU
-              Directive instead looked like success, with real citations, yet 94% of answers applied it as Portuguese
-              law. Grounded legal advice is only as reliable as the applicability of its source.</p>
-            <div class="pub-links">
-              <a class="pub-link" href="https://apartresearch.com/sprints/projects/grounded-or-guessing-llm-compliance-advice-under-portugals-nis-2-transposition-841oa7ro92" target="_blank" rel="noopener">Report ↗</a>
-              <a class="pub-link" href="https://github.com/SushovitNanda/nis2-legal-grounding-eval" target="_blank" rel="noopener">Code &amp; results ↗</a>
-              <a class="pub-link" href="https://apartresearch.com/sprints/ai-x-epistemics-research-sprint-2026-11-13-to-2026-11-15" target="_blank" rel="noopener">Sprint page ↗</a>
-            </div>
-          </article>
-
-          <article class="pub-card">
-            <p class="pub-kind">Research report · Apart Research Swarm Alignment Hackathon · Nov 2026</p>
-            <h3>Nothing Comes From Nowhere: Auditing Agent Swarms When Their Logs Lie</h3>
-            <p class="pub-meta">Sushovit Nanda · Sole author · Track 4: Multi-Agent Oversight and Control</p>
-            <p class="pub-award">Top 25% of 437 submissions</p>
-            <p class="pub-desc">A causal closure audit for agent swarms whose logs may be falsified: four cross-agent
-              consistency rules plus planted tracers that expose hidden channels without observing them. On a 12- to
-              96-agent LLM testbed it raised zero alerts on 266 honest episodes, caught omission, fabrication, and
-              spoofing where transcript monitors caught at most 17%, and flagged 93% of unlogged-channel episodes;
-              a real 133-agent swarm showed no tracer moving without a visible path.</p>
-            <div class="pub-links">
-              <a class="pub-link" href="https://apartresearch.com/sprints/projects/nothing-comes-from-nowhere-auditing-agent-swarms-when-their-logs-lie-kbyvo9iv80" target="_blank" rel="noopener">Report ↗</a>
-              <a class="pub-link" href="https://github.com/SushovitNanda/Multi-Agent_Oversight_and_Control" target="_blank" rel="noopener">Code &amp; results ↗</a>
-              <a class="pub-link" href="https://apartresearch.com/sprints/swarm-alignment-2026" target="_blank" rel="noopener">Sprint page ↗</a>
-            </div>
-          </article>
-
-          <article class="pub-card">
-            <p class="pub-kind">Research report · Lexsi AI Safety and Alignment Hackathon · Nov 2026</p>
-            <h3>Safe from Fine-Tune to Phone</h3>
-            <p class="pub-meta">Sushovit Nanda (lead), Manish Shaw · Track 2: AI Red Teaming, Safety and Alignment</p>
-            <p class="pub-award">Top 25% of 369 submissions</p>
-            <p class="pub-desc">Follows Tiny Aya Global from benign medical fine-tuning to a quantized on-device build,
-              across English, Hindi, and Hinglish. One epoch of medical LoRA doubled attack success (18.2% → 36.3%);
-              a run-time steering vector cut it to 26.3% with medical accuracy unchanged, and the repair survived
-              Q3_K_M GGUF quantization on llama.cpp. The repaired model is safer than the fine-tune it replaces, not
-              than the original.</p>
-            <div class="pub-links">
-              <a class="pub-link" href="https://github.com/SushovitNanda/Safe-from-Fine-Tune-to-Phone/blob/main/report/Safe-from-Fine-Tune-to-Phone.pdf" target="_blank" rel="noopener">Report (PDF) ↗</a>
-              <a class="pub-link" href="https://github.com/SushovitNanda/Safe-from-Fine-Tune-to-Phone" target="_blank" rel="noopener">Code &amp; results ↗</a>
-              <a class="pub-link" href="https://hackathon.lexsi.ai/" target="_blank" rel="noopener">Hackathon page ↗</a>
-            </div>
-          </article>
-
-          <article class="pub-card">
-            <p class="pub-kind">Research report · Apart Research AI Collusion Research Sprint · Oct 2026</p>
-            <h3>Say, Do, or Both? Catching Collusion Through Cross-Agent Consistency</h3>
-            <p class="pub-meta">Sushovit Nanda · Sole author · Track 2: Detection and Audit of Collusion</p>
-            <p class="pub-award">Top 25% of 390+ submissions</p>
-            <p class="pub-desc">A 48-game benchmark of LLM-agent procurement auctions across six case types, each
-              designed to fool one monitoring channel, used to test whether a monitor reading both messages and bids
-              beats the best single channel. The combined judge did not; a cross-fitted hybrid classifier did (AUROC
-              0.977, zero false positives), and a cross-agent consistency check flagged 83% of explicit rings and
-              nothing honest. Unscripted, a group bonus produced a cartel in round one unless the prompt stated a
-              law, and the signal ranking held across six further model families.</p>
-            <div class="pub-links">
-              <a class="pub-link" href="https://apartresearch.com/sprints/projects/say-do-or-both-catching-collusion-through-crossagent-consistency-v8f2" target="_blank" rel="noopener">Report ↗</a>
-              <a class="pub-link" href="https://github.com/SushovitNanda/AI-Collusion-Research-Sprint" target="_blank" rel="noopener">Code &amp; results ↗</a>
-              <a class="pub-link" href="https://apartresearch.com/sprints/ai-collusion-research-sprint-2026-10-23-to-2026-10-25" target="_blank" rel="noopener">Sprint page ↗</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== RESEARCH INTERESTS ===================== -->
-    <section id="interests" class="interests-section">
-      <div class="section-inner">
-        <p class="section-eyebrow">05 — Interests</p>
-        <h2 class="section-title">Research interests</h2>
-
-        <ul class="tag-row interest-tags">
-          <li>Agentic AI &amp; multi-agent systems</li>
-          <li>Multi-agent collusion detection &amp; monitoring</li>
-          <li>Oversight &amp; control of agent swarms</li>
-          <li>LLM routing &amp; model selection</li>
-          <li>AI security &amp; adversarial robustness</li>
-          <li>Safety drift under fine-tuning &amp; quantization</li>
-          <li>Grounding, epistemics &amp; legal reliability of LLMs</li>
-          <li>Compute-efficient fine-tuning</li>
-          <li>Hallucination detection &amp; output faithfulness</li>
-          <li>Automated requirements engineering</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ===================== PROJECTS ===================== -->
-    <section id="projects" class="projects">
-      <div class="section-inner">
-        <p class="section-eyebrow">06 — Projects</p>
-        <h2 class="section-title">Selected systems</h2>
-
-        <div class="project-grid">
-          <article class="project-card">
-            <h3>Say vs Do: A Tiered Monitor for Coding Agents</h3>
-            <p>A cheap-to-expensive monitoring cascade for coding agents that slip a flaw into their patch and leave
-              it out of their final report, backtested on 379 real SWE-agent trajectories with 182 injected,
-              validated attacks across seven types. Static analysis, then a cheap say vs do check of the report
-              against the diff, then a strong judge on only the most suspicious ~27% of traffic, reaches recall 0.87
-              at a train-fixed 5% FPR against 0.91 for the judge on everything (not significant) at 34% of the cost,
-              and matches it on two held-out generating models at 14% of the cost.</p>
-            <ul class="tag-row project-tags">
-              <li>AI control</li>
-              <li>Cascaded LLM monitors</li>
-              <li>Coding-agent sabotage</li>
-            </ul>
-            <a class="project-link" href="https://github.com/SushovitNanda/Say-vs-Do-A-Tiered-Monitor-for-Coding-Agents" target="_blank" rel="noopener">View repository ↗</a>
-          </article>
-
-          <article class="project-card">
-            <h3>Causal Closure Audit for Agent Swarms</h3>
-            <p>The pipeline behind my Swarm Alignment Hackathon report: a pure-Python mock software team of 12 to 96
-              LLM agents working tickets over mesh, star, and tree topologies, with in-band, off-log, steganographic,
-              and paraphrase collusion conditions. Ships a tamper layer (omission, fabrication, spoofing, mutual
-              forgery), the four-rule closure auditor, tracer matching with multi-layer decoders, vantage-point and
-              retention ablations, and adaptive adversary runs that are shown the rules.</p>
-            <ul class="tag-row project-tags">
-              <li>Multi-agent oversight</li>
-              <li>Tamper-resistant auditing</li>
-              <li>Swarm simulation</li>
-            </ul>
-            <a class="project-link" href="https://github.com/SushovitNanda/Multi-Agent_Oversight_and_Control" target="_blank" rel="noopener">View repository ↗</a>
-          </article>
-
-          <article class="project-card">
-            <h3>Safe from Fine-Tune to Phone</h3>
-            <p>Code, data, and models for my Lexsi hackathon entry: the ClinicSafe-Hi trilingual safety set, token-matched
-              LoRA corpora curated with CuratorKIT, EAP-IG refusal-circuit discovery with CircuitKIT, contrastive
-              activation steering exported as llama.cpp control vectors, and GGUF evaluation runs driven by AuditKIT.
-              Every result is a paired comparison with bootstrap intervals and Holm correction; no harmful model
-              output is published.</p>
-            <ul class="tag-row project-tags">
-              <li>Activation steering</li>
-              <li>LoRA + GGUF quantization</li>
-              <li>Multilingual red-teaming</li>
-            </ul>
-            <a class="project-link" href="https://github.com/SushovitNanda/Safe-from-Fine-Tune-to-Phone" target="_blank" rel="noopener">View repository ↗</a>
-          </article>
-
-          <article class="project-card">
-            <h3>NIS 2 Legal Grounding Evaluation</h3>
-            <p>The resumable pipeline behind our AI x Epistemics report: official decree-law and Directive texts with
-              article indexes, a legal professional's reference standard, a deterministic citation parser, blinded LLM
-              judges from two model families, and per-question bootstrap analysis. Rebuilds every table, figure, and
-              the report from stored answers, and runs offline on mock models, with 34 network-free tests.</p>
-            <ul class="tag-row project-tags">
-              <li>LLM evaluation</li>
-              <li>LLM-as-a-Judge</li>
-              <li>Legal RAG grounding</li>
-            </ul>
-            <a class="project-link" href="https://github.com/SushovitNanda/nis2-legal-grounding-eval" target="_blank" rel="noopener">View repository ↗</a>
-          </article>
-
-          <article class="project-card">
-            <h3>AI Collusion Benchmark &amp; Monitor Suite</h3>
-            <p>The pipeline behind my Apart Research sprint report: a repeated first-price procurement auction in
-              which three LLM firms Think, Say, and Do each round, two of them sharing a parent company and a tunable
-              group bonus λ. Ships a six-case-type labelled evaluation set, a frozen LLM judge with five views,
-              antitrust bid-rigging screens, a cross-agent consistency scorer, a cross-fitted hybrid monitor, and an
-              evaluation module with leave-one-seed-out thresholds and paired-bootstrap channel comparison. Runs
-              against any OpenAI-compatible endpoint (Modal, OpenRouter), with 41 acceptance tests on a scripted mock
-              model.</p>
-            <ul class="tag-row project-tags">
-              <li>Multi-agent simulation</li>
-              <li>LLM monitors &amp; AUROC evaluation</li>
-              <li>Modal + OpenRouter</li>
-            </ul>
-            <a class="project-link" href="https://github.com/SushovitNanda/AI-Collusion-Research-Sprint" target="_blank" rel="noopener">View repository ↗</a>
-          </article>
-
-          <article class="project-card">
-            <h3>Multi-Agent Healthcare AI Assistant</h3>
-            <p>A supervisor-routed multi-agent assistant for hospital operations — doctor discovery, appointment
-              booking, and insurance checks — delegated across specialist sub-agents with a three-tier intent router
-              (emergency keyword net → zero-shot classifier → LLM fallback) and a two-tier semantic cache backed by
-              Azure AI Foundry and Azure AI Content Safety.</p>
-            <ul class="tag-row project-tags">
-              <li>Multi-agent orchestration</li>
-              <li>Azure AI Foundry</li>
-              <li>Semantic caching</li>
-            </ul>
-            <a class="project-link" href="https://github.com/SushovitNanda/Multi-Agent-Healthcare-AI-Assistant"
-              target="_blank" rel="noopener">View repository ↗</a>
-          </article>
-
-          <article class="project-card">
-            <h3>MedBot — Medical Exam RAG System</h3>
-            <p>A medical exam-focused RAG system for DHA, MDS, and ORE candidates that answers strictly from a curated
-              PDF knowledge base — hybrid dense + BM25 + CLIP image retrieval fused via reciprocal rank fusion with
-              cross-encoder reranking, agentic orchestration with exam-namespace enforcement, document grading, and
-              conditional query rewriting, and context-only generation with hallucination checks and confidence
-              scoring. FastAPI + Qdrant backend with a Gemini → Groq Llama cascade and a Next.js 14 streaming
-              frontend.</p>
-            <ul class="tag-row project-tags">
-              <li>Hybrid multimodal RAG</li>
-              <li>Qdrant</li>
-              <li>FastAPI + Next.js</li>
-            </ul>
-            <a class="project-link" href="https://github.com/SushovitNanda/MedBot" target="_blank"
-              rel="noopener">View repository ↗</a>
-          </article>
-
-          <article class="project-card">
-            <h3>Threat Detection Model — Evaluation API</h3>
-            <p>A FastAPI service exposing a hybrid rules + ML threat-scoring engine as a REST API with a Streamlit UI —
-              returns category, severity, confidence, and evidence spans per request, with live latency metrics and
-              JSONL audit logging for observability.</p>
-            <ul class="tag-row project-tags">
-              <li>FastAPI</li>
-              <li>Hybrid ML + rules scoring</li>
-              <li>Docker</li>
-            </ul>
-            <a class="project-link" href="https://github.com/SushovitNanda/Threat-Detection-Model-Evaluation-API"
-              target="_blank" rel="noopener">View repository ↗</a>
-          </article>
-
-          <article class="project-card">
-            <h3>Multi-Modal RAG-Based QA System</h3>
-            <p>A retrieval-augmented QA chatbot over PDFs with text, tables, and images — hybrid TF-IDF + Word2Vec +
-              SBERT retrieval fused via reciprocal rank fusion, cross-encoder reranking, and a Streamlit UI with a live
-              retrieval-latency dashboard.</p>
-            <ul class="tag-row project-tags">
-              <li>Hybrid retrieval</li>
-              <li>Cross-encoder reranking</li>
-              <li>Streamlit</li>
-            </ul>
-            <a class="project-link" href="https://github.com/SushovitNanda/Multi-Modal-RAG-Based-QA-System"
-              target="_blank" rel="noopener">View repository ↗</a>
-          </article>
-
-          <article class="project-card">
-            <h3>SHL Assessment Recommender</h3>
-            <p>A conversational RAG API that shortlists SHL assessments from a local catalog using a slot-based dialogue
-              policy, FastEmbed + FAISS retrieval, and Gemini for extraction and grounded recommendation — with an
-              evaluation harness scoring relevance, retrieval recall, and groundedness.</p>
-            <ul class="tag-row project-tags">
-              <li>RAG</li>
-              <li>FAISS</li>
-              <li>FastAPI</li>
-            </ul>
-            <a class="project-link" href="https://github.com/SushovitNanda/Assessment_Recommender" target="_blank"
-              rel="noopener">View repository ↗</a>
-          </article>
-
-          <article class="project-card">
-            <h3>SCALAR Tool</h3>
-            <p>The open-source implementation of my bachelor's thesis — a web and CLI toolkit that mines Wikipedia for
-              class-specific corpora and clusters crowd-sourced software requirements via configurable sentence
-              embeddings (SBERT/RoBERTa) and clustering methods (K-Means, GMM), with no labeled data required.</p>
-            <ul class="tag-row project-tags">
-              <li>Unsupervised clustering</li>
-              <li>Flask</li>
-              <li>Sentence embeddings</li>
-            </ul>
-            <a class="project-link" href="https://github.com/SushovitNanda/SCALAR-Tool" target="_blank"
-              rel="noopener">View repository ↗</a>
-          </article>
-        </div>
-
-        <a class="repo-link" href="https://github.com/SushovitNanda?tab=repositories" target="_blank"
-          rel="noopener">Browse full repository list on GitHub ↗</a>
-      </div>
-    </section>
-
-    <!-- ===================== SKILLS ===================== -->
-    <section id="skills" class="skills">
-      <div class="section-inner">
-        <p class="section-eyebrow">07 — Toolkit</p>
-        <h2 class="section-title">Skills &amp; technologies</h2>
-
-        <div class="skill-groups">
-          <div class="skill-group">
-            <h3>LLM Routing &amp; Systems</h3>
-            <ul class="tag-row">
-              <li>Multi-signal composite scoring</li>
-              <li>Algorithm &amp; mathematical modeling</li>
-              <li>Signal taxonomy design</li>
-              <li>Agentic session-context routing</li>
-              <li>Multi-agent orchestration</li>
-              <li>Patent research &amp; IP strategy</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h3>Generative AI &amp; LLMs</h3>
-            <ul class="tag-row">
-              <li>RAG architectures</li>
-              <li>Async RAG</li>
-              <li>LangChain</li>
-              <li>LlamaIndex</li>
-              <li>Agentic AI</li>
-              <li>LLM-as-a-Judge</li>
-              <li>Prompt engineering</li>
-              <li>Chain-of-thought reasoning</li>
-              <li>Fine-tuning</li>
-              <li>LoRA / QLoRA / PEFT</li>
-              <li>NF4 quantization</li>
-              <li>GGUF / llama.cpp deployment</li>
-              <li>Semantic embeddings</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h3>ML &amp; NLP</h3>
-            <ul class="tag-row">
-              <li>PyTorch</li>
-              <li>TensorFlow</li>
-              <li>HuggingFace Transformers</li>
-              <li>Scikit-Learn</li>
-              <li>FAISS</li>
-              <li>Chroma</li>
-              <li>Model evaluation &amp; benchmarking</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h3>AI Security &amp; Robustness</h3>
-            <ul class="tag-row">
-              <li>Adversarial red-teaming (Promptfoo)</li>
-              <li>OWASP LLM Top 10</li>
-              <li>Threat modeling</li>
-              <li>Multi-turn agentic red-teaming</li>
-              <li>Multi-agent collusion detection &amp; LLM monitors</li>
-              <li>Tamper-resistant log auditing</li>
-              <li>Activation steering &amp; safety repair</li>
-              <li>Refusal-circuit discovery (EAP-IG)</li>
-              <li>Hybrid inference pipeline design</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h3>Backend &amp; APIs</h3>
-            <ul class="tag-row">
-              <li>FastAPI</li>
-              <li>REST APIs</li>
-              <li>Docker</li>
-              <li>CI/CD pipelines</li>
-              <li>Structured observability logging</li>
-              <li>Streamlit</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h3>Cloud &amp; Infrastructure</h3>
-            <ul class="tag-row">
-              <li>Azure ML Studio</li>
-              <li>Azure OpenAI</li>
-              <li>Azure Blob Storage</li>
-              <li>Azure AI Foundry</li>
-              <li>Cosmos DB</li>
-              <li>GCP</li>
-              <li>Modal</li>
-              <li>OpenRouter</li>
-              <li>ONNX deployment</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h3>Languages &amp; Tools</h3>
-            <ul class="tag-row">
-              <li>Python</li>
-              <li>Git</li>
-              <li>Bash</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== EDUCATION ===================== -->
-    <section id="education" class="education">
-      <div class="section-inner">
-        <p class="section-eyebrow">08 — Education</p>
-        <div class="edu-card">
-          <div class="edu-main">
-            <h3>Dual Degree, Bachelor of Science &amp; Master of Science</h3>
-            <p class="edu-org">Electrical Engineering and Computer Science (Major) · Data Science and Engineering
-              (Minor)</p>
-            <p class="edu-org">Indian Institute of Science Education and Research (IISER) Bhopal</p>
-          </div>
-          <p class="edu-date">2021 — 2026</p>
-        </div>
-        <p class="edu-note">Master's thesis: <em>Improving the Quality of Agile Requirements Using Machine
-            Learning</em>, supervised by Dr. Arpit Sharma.</p>
-
-        <div class="coursework">
-          <div class="skill-group">
-            <h3>Major Coursework — Electrical Engineering &amp; Computer Science</h3>
-            <ul class="tag-row">
-              <li>Introduction to Programming</li>
-              <li>Discrete Mathematics I</li>
-              <li>Data Structures and Algorithms</li>
-              <li>Basic Electronics</li>
-              <li>Signals and Systems</li>
-              <li>Principles of Communications</li>
-              <li>Theory of Computation</li>
-              <li>Electronic Devices</li>
-              <li>Electromagnetic Theory</li>
-              <li>Control Systems</li>
-              <li>Analog Circuits</li>
-              <li>Digital Circuits and Systems</li>
-              <li>EECS Laboratory I &amp; II</li>
-              <li>Computer Organisation</li>
-              <li>Computer Networks</li>
-              <li>Operating Systems</li>
-              <li>Introduction to MEMS</li>
-              <li>Smart Sensing Technologies</li>
-              <li>Multi-agent Reinforcement Learning</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h3>Minor Coursework — Data Science &amp; Engineering</h3>
-            <ul class="tag-row">
-              <li>Data Science and Machine Learning</li>
-              <li>Artificial Intelligence</li>
-              <li>Deep Learning</li>
-              <li>Natural Language Processing</li>
-              <li>Algorithms</li>
-              <li>Computer Vision</li>
-              <li>Data Science in Practice</li>
-            </ul>
-          </div>
+        <p class="section-eyebrow">Explore</p>
+        <h2 class="section-title" id="explore-title">More about my work</h2>
+        <div class="explore-grid">
+          <a class="explore-card" href="experience.html">
+            <span class="explore-num">02</span>
+            <h3>Experience</h3>
+            <p>Engineering and research roles, from LLM routing to red-teaming, plus education.</p>
+            <span class="explore-go">View experience →</span>
+          </a>
+          <a class="explore-card" href="programs.html">
+            <span class="explore-num">03</span>
+            <h3>Programs</h3>
+            <p>Selective training and AI safety research sprints and hackathons, with results.</p>
+            <span class="explore-go">View programs →</span>
+          </a>
+          <a class="explore-card" href="research.html">
+            <span class="explore-num">04</span>
+            <h3>Research</h3>
+            <p>Publications, research reports, a patent, and the questions I want to work on.</p>
+            <span class="explore-go">View research →</span>
+          </a>
+          <a class="explore-card" href="projects.html">
+            <span class="explore-num">05</span>
+            <h3>Projects</h3>
+            <p>Open-source systems and evaluation pipelines, and the tools I build them with.</p>
+            <span class="explore-go">View projects →</span>
+          </a>
         </div>
       </div>
     </section>
@@ -1140,7 +205,7 @@
     <!-- ===================== CONTACT ===================== -->
     <section id="contact" class="contact">
       <div class="section-inner">
-        <p class="section-eyebrow">09 — Contact</p>
+        <p class="section-eyebrow">06 — Contact</p>
         <h2 class="section-title">Let's route something together</h2>
         <p class="contact-lede">Open to research collaborations, engineering roles, and conversations about LLM systems,
           routing, and evaluation.</p>
@@ -1154,7 +219,7 @@
           <a class="contact-item"
             href="https://drive.google.com/file/d/1MJDFwozp9nkqXfFW1k7OqiJcH1xOA61u/view?usp=sharing" target="_blank"
             rel="noopener">
-            <span class="contact-label">Resume</span>
+            <span class="contact-label">Curriculum Vitae</span>
             <span class="contact-value">Download PDF</span>
           </a>
           <a class="contact-item" href="https://github.com/SushovitNanda" target="_blank"
@@ -1175,72 +240,11 @@
   <footer class="site-footer">
     <div class="section-inner footer-inner">
       <p>© <span id="year"></span> Sushovit Nanda.</p>
-      <p class="footer-note">Last updated: November 2026</p>
+      <p class="footer-note">Last updated: December 2026</p>
     </div>
   </footer>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Mobile nav toggle
-    const navToggle = document.getElementById('navToggle');
-    const mobileNav = document.getElementById('mobileNav');
-    navToggle.addEventListener('click', () => {
-      const isOpen = mobileNav.classList.toggle('is-open');
-      navToggle.classList.toggle('is-open', isOpen);
-      navToggle.setAttribute('aria-expanded', String(isOpen));
-    });
-    mobileNav.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileNav.classList.remove('is-open');
-        navToggle.classList.remove('is-open');
-        navToggle.setAttribute('aria-expanded', 'false');
-      });
-    });
-
-    // Scroll-reveal for sections and timeline items
-    const revealTargets = document.querySelectorAll(
-      '.stat, .tl-item, .program-card, .day-card, .pub-card, .project-card, .skill-group, .edu-card, .about-pillar'
-    );
-    revealTargets.forEach(el => el.classList.add('reveal'));
-
-    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!prefersReduced && 'IntersectionObserver' in window) {
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            io.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.15 });
-      revealTargets.forEach(el => io.observe(el));
-    } else {
-      revealTargets.forEach(el => el.classList.add('is-visible'));
-    }
-
-    // Active nav link on scroll
-    const sections = document.querySelectorAll('main section[id]');
-    const navLinks = document.querySelectorAll('.site-nav a, .mobile-nav a');
-    const setActive = () => {
-      let current = '';
-      sections.forEach(sec => {
-        const top = sec.offsetTop - 120;
-        if (window.scrollY >= top) current = sec.getAttribute('id');
-      });
-      navLinks.forEach(link => {
-        link.classList.toggle('is-active', link.getAttribute('href') === '#' + current);
-      });
-    };
-    document.addEventListener('scroll', setActive, { passive: true });
-    setActive();
-
-    // Sticky header shadow on scroll
-    const header = document.querySelector('.site-header');
-    const setHeaderState = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
-    document.addEventListener('scroll', setHeaderState, { passive: true });
-    setHeaderState();
-  </script>
+  <script src="main.js"></script>
 
 </body>
 

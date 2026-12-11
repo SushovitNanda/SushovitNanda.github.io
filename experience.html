@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience &amp; Education | Sushovit Nanda</title>
+  <meta name="description"
+    content="Professional experience and education of Sushovit Nanda: LLM routing architecture, agentic red-teaming, adversarial detection, and AI/ML research.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">SN<span class="brand-dot">·</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">About</a>
+        <a href="experience.html" class="is-active" aria-current="page">Experience</a>
+        <a href="programs.html">Programs</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <a href="mailto:sushovit21@iiserb.ac.in?cc=sushovit.nanda@gmail.com" class="nav-cta">Get in
+        touch</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav"
+        aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+      <a href="index.html">About</a>
+      <a href="experience.html" class="is-active" aria-current="page">Experience</a>
+      <a href="programs.html">Programs</a>
+      <a href="research.html">Research</a>
+      <a href="projects.html">Projects</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section id="experience" class="experience">
+      <div class="section-inner">
+        <p class="section-eyebrow">02 — Experience</p>
+        <h2 class="section-title">Research &amp; engineering timeline</h2>
+
+        <ol class="timeline">
+
+          <li class="tl-item">
+            <div class="tl-when"><span class="tl-date">May 2026 — Present</span></div>
+            <div class="tl-content">
+              <h3>Research Scientist Intern <span class="tl-org">· <a href="https://www.bizneuro.ai/" target="_blank" rel="noopener">BizNeuro AI</a></span></h3>
+              <p class="tl-role">Sole architect of the composite multi-signal scoring function S(m) for RouteNeuro, an
+                intelligent LLM routing system for agentic AI workloads achieving a routing-decision latency SLA of
+                sub-10ms P99.</p>
+              <ul>
+                <li>Named inventor on Indian Patent App. No. 202611070588; designed a four-class routing signal taxonomy
+                  — Semantic, Econometric, Operational, Governance — with full mathematical formulation.</li>
+                <li>Formulated a governance penalty mechanism enabling HIPAA/GDPR compliance tiers and PII sensitivity
+                  to act as continuously scored, tradeable dimensions rather than binary hard filters — a structural
+                  novelty over RouteLLM, OpenRouter, and LiteLLM.</li>
+                <li>Designed an agentic session-context signal preserving model continuity across multi-turn sessions,
+                  with rule-based overrides for active tool-call chains and context-window constraints.</li>
+                <li>Ran a 30+ page literature survey producing a novelty gap matrix and patent claim space forming the
+                  IP basis for the filed application; stood up the GCP infrastructure skeleton and module interface
+                  contracts for parallel team development.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <div class="tl-when"><span class="tl-date">Dec 2025 — Present</span></div>
+            <div class="tl-content">
+              <h3>AI/ML Engineer, Research and Development <span class="tl-org">· <a href="https://innobaytsolutions.com/" target="_blank"
+                  rel="noopener">Innobayt Innovative Solutions LLC</a></span></h3>
+              <p class="tl-role">Remote</p>
+              <h4 class="tl-subhead">AI safety and security</h4>
+              <ul>
+                <li>Led R&amp;D of a <strong>multi-turn agentic red-teaming framework</strong>. Attacker LLMs adaptively
+                  search for unsafe behaviour in target models, an LLM evaluator scores each round, and findings are
+                  compiled into vulnerability reports.</li>
+                <li>Ran controlled campaigns holding attacks constant across providers. GPT-5.1 mini was compromised in 6
+                  of 10 campaigns via OpenRouter versus 1–2 of 10 via Azure AI Foundry; traced the gap to provider-side
+                  safety layers rather than model weights.</li>
+                <li>Built the FastAPI attack-engine service that orchestrates data, guardrail, and breach-detection
+                  engines with per-round callbacks. Found and fixed a race condition that silently dropped evaluation
+                  rounds.</li>
+                <li>Architected a two-step hybrid threat detection pipeline (async FastAPI, ONNX on Azure, Docker and
+                  Kubernetes). It flags benign prompts in under 25ms and adversarial prompts in under 130ms.</li>
+                <li>Benchmarked the detector on 500+ adversarial prompts in Promptfoo, reaching 96%+ detection across
+                  all OWASP LLM Top 10 categories. Live at <a href="https://velyana.com/" target="_blank"
+                    rel="noopener">velyana.com ↗</a>.</li>
+                <li>Designed a 3-tier AI egress firewall (Forge Defend) for a client pilot: hard-block, LLM-based
+                  rewrite, and pass-through, with policies ingested automatically from client documents.</li>
+                <li>Built an async monitoring module that flags sensitive data leakage and hallucinations in LLM
+                  outputs, backed by a RAG pipeline on Azure ML and Cosmos DB.</li>
+              </ul>
+              <h4 class="tl-subhead">Production LLM systems</h4>
+              <ul>
+                <li>Built a stateful, graph-orchestrated <strong>multi-agent assistant</strong> on Azure OpenAI for a
+                  hospital network, covering intent understanding, symptom triage, doctor discovery, insurance
+                  validation, and appointment booking, at 11–14s per turn.</li>
+                <li>Paired a small-model router with a larger reasoning model, offloading 70%+ of micro-classification
+                  tasks and cutting token cost by about 65%.</li>
+                <li>Added a Redis-backed semantic cache (0.90+ similarity threshold) that returns verified answers to
+                  recurring queries in about 120ms.</li>
+                <li>Designed a promote-with-review improvement pipeline: nightly metrics, auto-generated candidate
+                  changes, shadow-run validation, a human review gate, and rollback-capable deployment.</li>
+                <li>Designed a 9-checkpoint abandonment detection model with a 2-minute idle watchdog and an async
+                  root-cause analyser for real-time visibility into patient drop-off.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <div class="tl-when"><span class="tl-date">Aug 2025 — May 2026</span></div>
+            <div class="tl-content">
+              <h3>Master's Thesis <span class="tl-org">· IISER Bhopal</span></h3>
+              <p class="tl-role">Improving the Quality of Agile Requirements Using Machine Learning — supervised by Dr.
+                Arpit Sharma.</p>
+              <ul>
+                <li>Built a curated dataset of 6,170 agile user stories annotated with six quality-violation labels;
+                  benchmarked 6 open-weight LLMs across 10 prompting strategies, improving up to 18% over zero-shot
+                  baselines.</li>
+                <li>Designed a four-paradigm evaluation framework spanning classical ML, deep sequential models,
+                  fine-tuned transformer encoders, and prompt-engineered LLMs across binary, multi-class, and
+                  multi-label classification.</li>
+                <li>Built an automated LLM-as-a-Judge pipeline replacing manual annotation at &gt;80% agreement
+                  consistency; applied NF4 quantization, cutting GPU memory by 50% while retaining &gt;95% accuracy.
+                </li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <div class="tl-when"><span class="tl-date">Jan 2025 — Jun 2025</span></div>
+            <div class="tl-content">
+              <h3>Bachelor's Thesis — SCALAR <span class="tl-org">· IISER Bhopal</span></h3>
+              <p class="tl-role">Semantic clustering &amp; labeling toolkit for crowd-based software requirements.</p>
+              <ul>
+                <li>Designed a semantic-embedding + unsupervised clustering pipeline requiring no labeled training data,
+                  reaching an F1 of 0.91 on held-out data.</li>
+                <li>Built a greedy cluster-labeling algorithm enabling zero-shot classification in data-scarce settings
+                  — cutting manual analysis effort 60–75% and letting teams process 4–5× more requirements in the same
+                  window.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <div class="tl-when"><span class="tl-date">May 2024 — Aug 2024</span></div>
+            <div class="tl-content">
+              <h3>Research Intern <span class="tl-org">· IIT Bhubaneswar</span></h3>
+              <p class="tl-role">Counterfactual reasoning, robustness, and quantization in LLMs.</p>
+              <ul>
+                <li>Ran controlled comparisons of zero-shot, few-shot, and chain-of-thought prompting across three model
+                  families to characterize prompt sensitivity and failure modes.</li>
+                <li>Fine-tuned LLMs with LoRA/QLoRA and NF4 quantization — 50% lower GPU memory with &gt;95% of
+                  full-precision accuracy retained; ablations improved task accuracy ~12% over baselines.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <div class="tl-when"><span class="tl-date">May 2023 — Aug 2023</span></div>
+            <div class="tl-content">
+              <h3>Summer Intern <span class="tl-org">· IIT Indore</span></h3>
+              <p class="tl-role">Machine Learning &amp; Support Vector Machines (SVM).</p>
+              <ul>
+                <li>Studied theoretical foundations, margin optimization, and dual formulation of Support Vector
+                  Machines (SVM) for classification and regression tasks.</li>
+                <li>Implemented ML algorithms and kernel functions in MATLAB using <code>fitcsvm</code> across benchmark
+                  datasets.</li>
+              </ul>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section id="education" class="education">
+      <div class="section-inner">
+        <p class="section-eyebrow">02 — Education</p>
+        <div class="edu-card">
+          <div class="edu-main">
+            <h3>Dual Degree, Bachelor of Science &amp; Master of Science</h3>
+            <p class="edu-org">Electrical Engineering and Computer Science (Major) · Data Science and Engineering
+              (Minor)</p>
+            <p class="edu-org">Indian Institute of Science Education and Research (IISER) Bhopal</p>
+          </div>
+          <p class="edu-date">2021 — 2026</p>
+        </div>
+        <p class="edu-note">Master's thesis: <em>Improving the Quality of Agile Requirements Using Machine
+            Learning</em>, supervised by Dr. Arpit Sharma.</p>
+
+        <div class="coursework">
+          <div class="skill-group">
+            <h3>Major Coursework — Electrical Engineering &amp; Computer Science</h3>
+            <ul class="tag-row">
+              <li>Introduction to Programming</li>
+              <li>Discrete Mathematics I</li>
+              <li>Data Structures and Algorithms</li>
+              <li>Basic Electronics</li>
+              <li>Signals and Systems</li>
+              <li>Principles of Communications</li>
+              <li>Theory of Computation</li>
+              <li>Electronic Devices</li>
+              <li>Electromagnetic Theory</li>
+              <li>Control Systems</li>
+              <li>Analog Circuits</li>
+              <li>Digital Circuits and Systems</li>
+              <li>EECS Laboratory I &amp; II</li>
+              <li>Computer Organisation</li>
+              <li>Computer Networks</li>
+              <li>Operating Systems</li>
+              <li>Introduction to MEMS</li>
+              <li>Smart Sensing Technologies</li>
+              <li>Multi-agent Reinforcement Learning</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Minor Coursework — Data Science &amp; Engineering</h3>
+            <ul class="tag-row">
+              <li>Data Science and Machine Learning</li>
+              <li>Artificial Intelligence</li>
+              <li>Deep Learning</li>
+              <li>Natural Language Processing</li>
+              <li>Algorithms</li>
+              <li>Computer Vision</li>
+              <li>Data Science in Practice</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="page-next" aria-label="Next page">
+      <div class="section-inner">
+        <a class="page-next-link" href="programs.html">
+          <span class="page-next-eyebrow">Next · 03</span>
+          <span class="page-next-title">Programs &amp; research sprints →</span>
+        </a>
+      </div>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-inner footer-inner">
+      <p>© <span id="year"></span> Sushovit Nanda.</p>
+      <p class="footer-note">Last updated: December 2026</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+
+</body>
+
+</html>

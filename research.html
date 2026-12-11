@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research &amp; Publications | Sushovit Nanda</title>
+  <meta name="description"
+    content="Publications, research reports, patents, and research interests of Sushovit Nanda: LLM evaluation, AI control, multi-agent oversight, and AI security.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">SN<span class="brand-dot">·</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">About</a>
+        <a href="experience.html">Experience</a>
+        <a href="programs.html">Programs</a>
+        <a href="research.html" class="is-active" aria-current="page">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <a href="mailto:sushovit21@iiserb.ac.in?cc=sushovit.nanda@gmail.com" class="nav-cta">Get in
+        touch</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav"
+        aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+      <a href="index.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="programs.html">Programs</a>
+      <a href="research.html" class="is-active" aria-current="page">Research</a>
+      <a href="projects.html">Projects</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== RESEARCH / PUBLICATIONS ===================== -->
+    <section id="research" class="research">
+      <div class="section-inner">
+        <p class="section-eyebrow">04 — Research</p>
+        <h2 class="section-title">Publications &amp; patents</h2>
+
+        <div class="pub-grid">
+          <article class="pub-card">
+            <p class="pub-kind">Patent · Filed Jun 5, 2026</p>
+            <h3>System and Method for Intelligent Routing of Inference Requests to Language Models</h3>
+            <p class="pub-meta">Sushovit Nanda · Indian Patent Application No. 202611070588</p>
+            <p class="pub-desc">Named inventor and principal architect of the four-class signal taxonomy and composite
+              scoring function S(m) underlying RouteNeuro's routing decisions.</p>
+          </article>
+
+          <article class="pub-card">
+            <p class="pub-kind">Paper · Major revisions — response submitted, Science of Computer Programming (Elsevier)
+            </p>
+            <h3>SCALAR: Semantic Clustering and Labeling Based Toolkit for Classification of Crowd-Based Software
+              Requirements</h3>
+            <p class="pub-meta">Sushovit Nanda, Arpit Sharma</p>
+            <p class="pub-desc">An open-source unsupervised toolkit that clusters and labels crowd-sourced software
+              requirements via sentence embeddings, eliminating the need for labeled training data.</p>
+            <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5588660" target="_blank"
+              rel="noopener">Read on SSRN ↗</a>
+          </article>
+
+          <article class="pub-card">
+            <p class="pub-kind">Research report · Apart Research × SL5 Threat Intelligence &amp; Threat Modelling
+              Hackathon · Dec 2026</p>
+            <h3>Predictable Blind Spots: AI Threat Modellers Miss the Same Flaws, and Cheap Models Can Forecast Which
+            </h3>
+            <p class="pub-meta">Sushovit Nanda · Sole author · Track 2: Threat Modelling</p>
+            <p class="pub-desc">A control-ablation audit of 20 LLMs from 12 developers asked to threat-model a
+              fictional SL5-style facility that holds frontier model weights, with 30 security controls switched in
+              and out so that the true flaws are known. Models track the controls, but much less for subtle flaws,
+              also report intact controls as weak, and shift with wording beyond run-to-run noise. Models from
+              different developers miss the same flaws, so agreement across models adds less than it seems. In
+              exploratory analyses, 11 open-weight models forecast 9 closed-weight models' blind spots at AUC
+              0.94.</p>
+            <div class="pub-links">
+              <a class="pub-link" href="https://github.com/SushovitNanda/Predictable_Blind_Spots/blob/main/Predictable_Blind_Spots.pdf" target="_blank" rel="noopener">Report (PDF) ↗</a>
+              <a class="pub-link" href="https://github.com/SushovitNanda/Predictable_Blind_Spots" target="_blank" rel="noopener">Code &amp; results ↗</a>
+              <a class="pub-link" href="https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026#overview" target="_blank" rel="noopener">Sprint page ↗</a>
+            </div>
+          </article>
+
+          <article class="pub-card">
+            <p class="pub-kind">Research report · Apart Research AI x Epistemics Research Sprint · Nov 2026</p>
+            <h3>Grounded or Guessing? LLM Compliance Advice under Portugal's NIS 2 Transposition</h3>
+            <p class="pub-meta">Beatriz Lourenço, Sushovit Nanda · Track 1</p>
+            <p class="pub-award">Top 10% of 466 submissions</p>
+            <p class="pub-desc">Tests when retrieval grounds legal advice, using a decree-law the models had never
+              seen. Against a 71-item checklist written by a legal professional, giving models the right text lifted
+              coverage from 27% to 88% and cut answers with unsupported claims from 95% to 10%. Giving them the EU
+              Directive instead looked like success, with real citations, yet 94% of answers applied it as Portuguese
+              law. Grounded legal advice is only as reliable as the applicability of its source.</p>
+            <div class="pub-links">
+              <a class="pub-link" href="https://apartresearch.com/sprints/projects/grounded-or-guessing-llm-compliance-advice-under-portugals-nis-2-transposition-841oa7ro92" target="_blank" rel="noopener">Report ↗</a>
+              <a class="pub-link" href="https://github.com/SushovitNanda/nis2-legal-grounding-eval" target="_blank" rel="noopener">Code &amp; results ↗</a>
+              <a class="pub-link" href="https://apartresearch.com/sprints/ai-x-epistemics-research-sprint-2026-11-13-to-2026-11-15" target="_blank" rel="noopener">Sprint page ↗</a>
+            </div>
+          </article>
+
+          <article class="pub-card">
+            <p class="pub-kind">Research report · Apart Research Swarm Alignment Hackathon · Nov 2026</p>
+            <h3>Nothing Comes From Nowhere: Auditing Agent Swarms When Their Logs Lie</h3>
+            <p class="pub-meta">Sushovit Nanda · Sole author · Track 4: Multi-Agent Oversight and Control</p>
+            <p class="pub-award">Top 25% of 437 submissions</p>
+            <p class="pub-desc">A causal closure audit for agent swarms whose logs may be falsified: four cross-agent
+              consistency rules plus planted tracers that expose hidden channels without observing them. On a 12- to
+              96-agent LLM testbed it raised zero alerts on 266 honest episodes, caught omission, fabrication, and
+              spoofing where transcript monitors caught at most 17%, and flagged 93% of unlogged-channel episodes;
+              a real 133-agent swarm showed no tracer moving without a visible path.</p>
+            <div class="pub-links">
+              <a class="pub-link" href="https://apartresearch.com/sprints/projects/nothing-comes-from-nowhere-auditing-agent-swarms-when-their-logs-lie-kbyvo9iv80" target="_blank" rel="noopener">Report ↗</a>
+              <a class="pub-link" href="https://github.com/SushovitNanda/Multi-Agent_Oversight_and_Control" target="_blank" rel="noopener">Code &amp; results ↗</a>
+              <a class="pub-link" href="https://apartresearch.com/sprints/swarm-alignment-2026" target="_blank" rel="noopener">Sprint page ↗</a>
+            </div>
+          </article>
+
+          <article class="pub-card">
+            <p class="pub-kind">Research report · Lexsi AI Safety and Alignment Hackathon · Nov 2026</p>
+            <h3>Safe from Fine-Tune to Phone</h3>
+            <p class="pub-meta">Sushovit Nanda (lead), Manish Shaw · Track 2: AI Red Teaming, Safety and Alignment</p>
+            <p class="pub-award">Top 25% of 369 submissions</p>
+            <p class="pub-desc">Follows Tiny Aya Global from benign medical fine-tuning to a quantized on-device build,
+              across English, Hindi, and Hinglish. One epoch of medical LoRA doubled attack success (18.2% → 36.3%);
+              a run-time steering vector cut it to 26.3% with medical accuracy unchanged, and the repair survived
+              Q3_K_M GGUF quantization on llama.cpp. The repaired model is safer than the fine-tune it replaces, not
+              than the original.</p>
+            <div class="pub-links">
+              <a class="pub-link" href="https://github.com/SushovitNanda/Safe-from-Fine-Tune-to-Phone/blob/main/report/Safe-from-Fine-Tune-to-Phone.pdf" target="_blank" rel="noopener">Report (PDF) ↗</a>
+              <a class="pub-link" href="https://github.com/SushovitNanda/Safe-from-Fine-Tune-to-Phone" target="_blank" rel="noopener">Code &amp; results ↗</a>
+              <a class="pub-link" href="https://hackathon.lexsi.ai/" target="_blank" rel="noopener">Hackathon page ↗</a>
+            </div>
+          </article>
+
+          <article class="pub-card">
+            <p class="pub-kind">Research report · Apart Research AI Collusion Research Sprint · Oct 2026</p>
+            <h3>Say, Do, or Both? Catching Collusion Through Cross-Agent Consistency</h3>
+            <p class="pub-meta">Sushovit Nanda · Sole author · Track 2: Detection and Audit of Collusion</p>
+            <p class="pub-award">Top 25% of 390+ submissions</p>
+            <p class="pub-desc">A 48-game benchmark of LLM-agent procurement auctions across six case types, each
+              designed to fool one monitoring channel, used to test whether a monitor reading both messages and bids
+              beats the best single channel. The combined judge did not; a cross-fitted hybrid classifier did (AUROC
+              0.977, zero false positives), and a cross-agent consistency check flagged 83% of explicit rings and
+              nothing honest. Unscripted, a group bonus produced a cartel in round one unless the prompt stated a
+              law, and the signal ranking held across six further model families.</p>
+            <div class="pub-links">
+              <a class="pub-link" href="https://apartresearch.com/sprints/projects/say-do-or-both-catching-collusion-through-crossagent-consistency-v8f2" target="_blank" rel="noopener">Report ↗</a>
+              <a class="pub-link" href="https://github.com/SushovitNanda/AI-Collusion-Research-Sprint" target="_blank" rel="noopener">Code &amp; results ↗</a>
+              <a class="pub-link" href="https://apartresearch.com/sprints/ai-collusion-research-sprint-2026-10-23-to-2026-10-25" target="_blank" rel="noopener">Sprint page ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RESEARCH INTERESTS ===================== -->
+    <section id="interests" class="interests-section">
+      <div class="section-inner">
+        <p class="section-eyebrow">04 — Interests</p>
+        <h2 class="section-title">Research interests</h2>
+
+        <ul class="tag-row interest-tags">
+          <li>Agentic AI &amp; multi-agent systems</li>
+          <li>Multi-agent collusion detection &amp; monitoring</li>
+          <li>Oversight &amp; control of agent swarms</li>
+          <li>LLM routing &amp; model selection</li>
+          <li>AI security &amp; adversarial robustness</li>
+          <li>Safety drift under fine-tuning &amp; quantization</li>
+          <li>Grounding, epistemics &amp; legal reliability of LLMs</li>
+          <li>Compute-efficient fine-tuning</li>
+          <li>Hallucination detection &amp; output faithfulness</li>
+          <li>Automated requirements engineering</li>
+        </ul>
+      </div>
+    </section>
+
+    <nav class="page-next" aria-label="Next page">
+      <div class="section-inner">
+        <a class="page-next-link" href="projects.html">
+          <span class="page-next-eyebrow">Next · 05</span>
+          <span class="page-next-title">Projects &amp; toolkit →</span>
+        </a>
+      </div>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-inner footer-inner">
+      <p>© <span id="year"></span> Sushovit Nanda.</p>
+      <p class="footer-note">Last updated: December 2026</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+
+</body>
+
+</html>
