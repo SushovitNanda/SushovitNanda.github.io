@@ -590,6 +590,8 @@ img { max-width: 100%; display: block; }
 .pub-award { font-size: 12px; padding: 4px 10px; margin-bottom: 12px; }
 .recognition-desc { font-size: 15px; color: var(--text-muted); line-height: 1.7; margin: 0; }
 .recognition-desc strong { color: var(--text); font-weight: 600; }
+.recognition-desc a { color: var(--accent-2); border-bottom: 1px solid var(--accent-2); transition: color 0.2s ease; }
+.recognition-desc a:hover { color: var(--accent); }
 .recognition-meta {
   font-family: var(--font-mono);
   font-size: 12.5px;
