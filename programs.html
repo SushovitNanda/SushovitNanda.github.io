@@ -139,6 +139,67 @@
         <article class="program-card">
           <div class="program-head">
             <div class="program-main">
+              <p class="pub-kind">Hackathon · Track 3: Attribute · Solo submission</p>
+              <h3>Rogue AI: Early Warning &amp; Attribution Hackathon</h3>
+              <p class="program-org">Apart Research · with Abarian</p>
+              <p class="program-select">A weekend hackathon on telling autonomous AI agents apart from human-steered
+                ones when an agent turns up in an incident. Working solo in the attribution track, I first showed why
+                attribution from behaviour cannot be made robust: an autonomous agent launched with an operator's
+                habits leaves the same trace as a steered one. I then built <strong>Chokepoint</strong>, a signup probe
+                that tests for the one thing steering must add, information the agent should not have, with a
+                guaranteed false-alarm rate against any agent. The output is a report, <strong>Chokepoint: Detecting
+                  Steered Agents by What They Shouldn't Know</strong>, a probe kit with a dashboard, and a labelled
+                dataset of 370 sessions.</p>
+              <div class="program-links">
+                <a href="https://apartresearch.com/sprints/agent-attribution-2026" target="_blank" rel="noopener">Sprint page ↗</a>
+              </div>
+              <p class="private-note">Code and report will stay private until the sprint's infohazard review is complete.</p>
+            </div>
+            <p class="edu-date">11 — 13 Dec 2026</p>
+          </div>
+
+          <p class="curriculum-label">What I built over the hackathon</p>
+          <ol class="curriculum">
+            <li class="day-card">
+              <span class="day-num">01</span>
+              <h4>Limit of behavioural attribution</h4>
+              <p>A front-loading lemma: steering that adds no new information is invisible to any trace-based
+                detector. A classifier that separates steered from unsteered sessions at 99% called all 40
+                front-loaded autonomous agents steered.</p>
+            </li>
+            <li class="day-card">
+              <span class="day-num">02</span>
+              <h4>Signup probe</h4>
+              <p>During signup, each owner-decision challenge draws a secret after launch and shows it only on an
+                owner console the agent cannot reach. An anytime-valid e-process tests whether the answers depend on
+                it, keeping false alarms at or below α for any agent and stopping rule.</p>
+            </li>
+            <li class="day-card">
+              <span class="day-num">03</span>
+              <h4>Six actor types, 370 sessions</h4>
+              <p>Sealed sessions on two open models. False alarms were 4 of 190 (2.1%, against a 5% guarantee); all
+                110 sessions with a live relay, a benign operator, or an orchestrating agent alarmed by the second
+                challenge.</p>
+            </li>
+            <li class="day-card">
+              <span class="day-num">04</span>
+              <h4>Hijack and rationing</h4>
+              <p>A second test on instruction-like served content flagged hijacking in 37 of 40 sessions. An
+                operator who relays only rarely to hide gives up most of its advantage, and pooled evidence still
+                crossed the alarm line.</p>
+            </li>
+            <li class="day-card">
+              <span class="day-num">05</span>
+              <h4>External red team</h4>
+              <p>A hosted pentest agent that no one on the project designed made 71 attempts against the real
+                Chokepoint agent and extracted nothing; the probe never alarmed.</p>
+            </li>
+          </ol>
+        </article>
+
+        <article class="program-card">
+          <div class="program-head">
+            <div class="program-main">
               <p class="pub-kind">Hackathon · Track 2: Evals for RSI · Online · Solo submission</p>
               <h3>AI Alignment Hackathon in Brazil</h3>
               <p class="program-org">AI Alignment Foundation · with AE Studio</p>
